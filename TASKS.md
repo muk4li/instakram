@@ -1,5 +1,7 @@
 # Operatives Backlog
 
+Nur aufgabenbezogene Einträge lesen. Abgeschlossene Details und datierte Nachweise im Protokoll bzw. in der verlinkten Git-Historie, keine doppelte Statuspflege.
+
 ## ENC-001 – Mojibake aus Instagram-Exporten reparieren
 - Status: Abgeschlossen (PR #1, gemergt als `663191d`, CI grün). Parser repariert UTF-8-als-Latin-1-Text; bestehende
   Datenbanken werden einmalig beim Start ohne Duplikate repariert.

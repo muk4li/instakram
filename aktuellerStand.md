@@ -13,3 +13,7 @@
 - **Offen:** META-001/META-002 in Review (PR #5), UI-001 (Entwurf vom Nutzer),
   PERF-001, Entscheidungen SET-001/LEG-001; CI-001, SRV-001.
 - **Nächster Schritt:** PR #5 mergen und Export neu importieren, Ergebnis prüfen.
+
+## Protokoll (neueste zuerst)
+
+- 2026-12-04: Lean-Governance, selektiver Kontext und Statuspflege. Pflicht-Unit-Tests vor dem Doku-Commit auf unverändertem Basiscode per [CI-Neulauf](https://github.com/muk4li/instakram/actions/runs/45030407204/attempts/2) bestanden; keine neue lokale oder Live-Abnahme. Kein Code-/Daten-/Vertragswechsel.
