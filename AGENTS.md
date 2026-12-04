@@ -17,15 +17,13 @@
   wesentliche Änderungen Regressionstests ergänzen.
 - Nichts als fertig, getestet oder plattformkompatibel behaupten, was nicht
   tatsächlich verifiziert ist. Blockierte Schritte offen benennen.
-- Nach abgeschlossenen Schritten README, `aktuellerStand.md` und `TASKS.md`
-  aktualisieren. Bericht: Ausgangscommit, Änderung, Tests, PR/CI, offene Punkte.
+- Statuskopf und relevante TASKS-Einträge lesen, historische Details nur bei Bedarf. Nach Verhaltensänderungen Kopf von `aktuellerStand.md` ersetzen, eine Protokollzeile und betroffene Tasks im selben PR pflegen; README nur bei geänderten Aussagen. Keine Doppelkopien oder zentrale Pflege lokaler Änderungen. Bericht: Ausgangscommit, Änderung, Tests, PR/CI, offene Punkte.
 
 # Übergreifende Architektur
 
 - [Centrality](https://github.com/muk4li/centrality) besitzt die Gesamtarchitektur
   und die Verträge zwischen den Repositories. Bei repoübergreifenden Änderungen
-  (z. B. Hub-Anbindung, Auth, Netzwerkbindung, Packaging) zuerst dort
-  `docs/START-HERE.md`, `DECISIONS.md` und `CURRENT-STATE.md` lesen. Für instakram
+  (z. B. Hub-Anbindung, Auth, Netzwerkbindung, Packaging) die [Centrality-Leseweiche](https://github.com/muk4li/centrality/blob/main/docs/START-HERE.md) nutzen und betroffene Entscheidungen/Verträge lesen; bei Risiko/Widerspruch Kontext erweitern. Lokale Aufgaben brauchen keinen zentralen Vollscan. Für instakram
   selbst bleiben Code, Tests und diese Datei maßgeblich.
 - Ist Centrality nicht erreichbar, die Lücke melden und keine grenzverändernden
   Entscheidungen treffen. Keine privaten Centrality-Inhalte hierher kopieren.
